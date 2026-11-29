@@ -45,6 +45,7 @@ import stripePaymentGatewayAustralia from './stripe-payment-gateway-australia'
 import squarePaymentGatewayAustralia from './square-payment-gateway-australia'
 import nmiPaymentGatewayAustralia from './nmi-payment-gateway-australia'
 import bestWordpressHostingAustralia from './best-wordpress-hosting-australia'
+import bluehostAiBuilderReview from './bluehost-ai-builder-review'
 
 export const blogData = [
   misshostingthestressfreewebhostyouvebeenlookingfor,
@@ -94,6 +95,7 @@ export const blogData = [
   squarePaymentGatewayAustralia,
   nmiPaymentGatewayAustralia,
   bestWordpressHostingAustralia,
+  bluehostAiBuilderReview,
 
   // more blogs here
 ]

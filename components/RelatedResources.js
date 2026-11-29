@@ -76,6 +76,7 @@ const LINK_TEXT = {
   "hosting-dot-com-review": "our Hosting.com review",
   "best-windows-hosting-providers": "best Windows hosting providers",
   "bluehost-review": "our Bluehost review",
+  "bluehost-ai-builder-review": "our Bluehost AI Builder review",
   "best-ai-website-builders": "the best AI website builders compared",
   "best-linux-hosting-providers": "best Linux hosting providers",
   "best-email-hosting-providers": "best email hosting providers",
