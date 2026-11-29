@@ -111,6 +111,19 @@ export default function RootLayout({ children }) {
         {/* ---------- SCHEMA MARKUP ---------- */}
         <SchemaMarkup />
 
+        {/* ---------- GOOGLE TAG MANAGER ---------- */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-5PS3RWCW"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+
         {/* ---------- EXTERNAL CSS ---------- */}
         <link
           rel="stylesheet"
