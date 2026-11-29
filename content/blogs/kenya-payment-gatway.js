@@ -78,7 +78,7 @@ const FAQ_ITEMS = [
   {
     question: "Why is a Kenya guide useful for other African countries?",
     answer:
-      "Kenya has a mature mobile-money market and a clear CBK licensing framework, so the questions it raises — local method coverage, regulator status, settlement, and plugin ownership — apply across Africa. Payment methods and licences remain country-specific, so use the framework rather than copying Kenya's provider list wholesale.",
+      "Kenya has a mature mobile-money market and a clear CBK licensing framework, so the questions it raises (local method coverage, regulator status, settlement, and plugin ownership) apply across Africa. Payment methods and licences remain country-specific, so use the framework rather than copying Kenya's provider list wholesale.",
   },
 ];
 
@@ -166,7 +166,7 @@ const KenyaPaymentGatewayContent = () => (
         />
         <figcaption>
           Choosing a gateway for a Kenyan website comes down to method fit,
-          regulator evidence, and plugin ownership &mdash; each checked against
+          regulator evidence, and plugin ownership, each checked against
           primary sources for this guide.
         </figcaption>
       </figure>
@@ -365,8 +365,8 @@ const KenyaPaymentGatewayContent = () => (
       <p>
         The table uses primary-source information and labels the date of each snapshot. It is
         a shortlist, not a ranking. The star ratings in each provider card are our editorial
-        assessment of the verified facts in this guide &mdash; method coverage, published
-        pricing, settlement transparency, and plugin ownership &mdash; not results from tests
+        assessment of the verified facts in this guide (method coverage, published
+        pricing, settlement transparency, and plugin ownership), not results from tests
         we ran ourselves.
       </p>
 
@@ -513,8 +513,8 @@ const KenyaPaymentGatewayContent = () => (
           decoding="async"
         />
         <figcaption>
-          Flutterwave positions itself for enterprises, startups, and emerging markets
-          &mdash; its Kenya pricing page is the most detailed dated fee schedule in this
+          Flutterwave positions itself for enterprises, startups, and emerging markets:
+           its Kenya pricing page is the most detailed dated fee schedule in this
           comparison, checked {REVIEWED}.
         </figcaption>
       </figure>
@@ -556,7 +556,7 @@ const KenyaPaymentGatewayContent = () => (
         />
         <figcaption>
           Paystack&rsquo;s Africa-wide positioning: a CBK-listed PSP with a maintained
-          WooCommerce plugin &mdash; but Kenya-specific fees still need to be confirmed in
+          WooCommerce plugin, but Kenya-specific fees still need to be confirmed in
           writing before you commit.
         </figcaption>
       </figure>
@@ -782,20 +782,20 @@ const KenyaPaymentGatewayContent = () => (
         <li>
           <Link href="/blogs/payment-gateways" className="text-emerald-800 underline">
             Payment gateways: US-focused guide
-          </Link>{" "}
-          — definitions, card and ACH rails, PCI DSS, disputes, and dated US provider pricing.
+          </Link>,
+          definitions, card and ACH rails, PCI DSS, disputes, and dated US provider pricing.
         </li>
         <li>
           <Link href="/blogs/payment-gateway-in-pakistan" className="text-emerald-800 underline">
             Payment gateway in Pakistan
-          </Link>{" "}
-          — SBP framework, Raast, JazzCash, Easypaisa, PayFast, and XPay.
+          </Link>,
+          SBP framework, Raast, JazzCash, Easypaisa, PayFast, and XPay.
         </li>
         <li>
           <Link href="/blogs/best-payment-gateway-woocommerce-pakistan" className="text-emerald-800 underline">
             Best payment gateway for WooCommerce in Pakistan
-          </Link>{" "}
-          — plugin verification and checkout checks that also apply in Africa.
+          </Link>,
+          plugin verification and checkout checks that also apply in Africa.
         </li>
       </ul>
 

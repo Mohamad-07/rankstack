@@ -87,23 +87,23 @@ const TEST_CHECKS = [
   },
   {
     label: "Clarifying questions were free",
-    text: "Mid-build it asked “Which best describes you?” with four options. Answering it cost nothing — questions are free, only site-changing messages spend credits.",
+    text: "Mid-build it asked “Which best describes you?” with four options. Answering it cost nothing, questions are free, only site-changing messages spend credits.",
   },
   {
     label: "A build I could walk away from",
-    text: "Generation ran as a visible checklist — set up the site’s look, add enquiries and content, build the dashboard, build the pages — with the note “Keeps going if you leave.”",
+    text: "Generation ran as a visible checklist, set up the site’s look, add enquiries and content, build the dashboard, build the pages, with the note “Keeps going if you leave.”",
   },
   {
     label: "One prompt, six pages",
     text: "Home, Services, Pricing, Work, About and Contact came out of a single message. I did not have to ask page by page.",
   },
   {
-    label: "The prompt was cut off — once",
+    label: "The prompt was cut off once",
     text: "My message ended after “Pricing” and the AI said so itself, adding Projects and Contact pages on its own. The Projects page shows up as Work in the navigation. That is one example from one test, not a promise about how it will handle your prompt every time.",
   },
   {
     label: "The palette landed",
-    text: "Navy, white and cyan — what I asked for — appears in the hero panel, the cyan accents, the buttons and the footer without me touching a style setting.",
+    text: "Navy, white and cyan, what I asked for, appears in the hero panel, the cyan accents, the buttons and the footer without me touching a style setting.",
   },
   {
     label: "Enquiry plumbing was pre-wired",
@@ -141,7 +141,7 @@ const BluehostAiBuilderReviewContent = () => (
           decoding="async"
         />
         <figcaption>
-          The end of the site I built in this test &mdash; a generated FAQ,
+          The end of the site I built in this test: a generated FAQ,
           a consultation call-to-action and a full footer, all from one prompt.
         </figcaption>
       </figure>
@@ -149,11 +149,11 @@ const BluehostAiBuilderReviewContent = () => (
       <Toc />
 
       <p>
-        I gave the Bluehost AI Builder one job: build a website for a small
+        I gave the Bluehost AI Builder one job, build a website for a small
         business, start to finish, and tell me honestly what happened. The
         business was <strong>BrightPath Digital</strong>, a Melbourne digital
         marketing agency I set up for this test, and the brief was a realistic
-        one &mdash; navy, white and cyan branding, Home, About, Services,
+        one: navy, white and cyan branding, Home, About, Services,
         Pricing and Contact pages, a Projects section, an enquiry form, and an
         admin dashboard where a team could manage those enquiries.
       </p>
@@ -162,7 +162,7 @@ const BluehostAiBuilderReviewContent = () => (
         Over two sessions I watched it turn that prompt into a six-page site,
         saw my own message get cut off mid-sentence, checked every screen
         against a twelve-point list, and read the plan limits line by line.
-        This is what the Bluehost AI Builder actually did &mdash; the good, the
+        This is what the Bluehost AI Builder actually did: the good, the
         awkward, and the fine print on credits.
       </p>
 
@@ -172,7 +172,7 @@ const BluehostAiBuilderReviewContent = () => (
           content campaign. Bluehost paid for this content. We may earn a
           commission if you sign up through our links, at no extra cost to you.
           Commissions never change what we observed in testing, and the prices
-          below were observed on {TESTED} &mdash; confirm them on Bluehost
+          below were observed on {TESTED}: confirm them on Bluehost
           official pages before you buy.
         </p>
       </div>
@@ -183,9 +183,9 @@ const BluehostAiBuilderReviewContent = () => (
           "One prompt produced a six-page site for my test agency: Home, Services, Pricing, Work, About and Contact, plus an enquiry form and dashboard",
           "The Free plan is genuinely free: $0, no credit card, 5 credits a day up to 30 per 30-day period, publishing on a Bluehost address (observed 28 November 2026)",
           "Paid plans run Lite $20/mo (100 credits), Standard $40/mo (200), Pro $80/mo (400); every site-changing message costs one credit",
-          "Free sites live on an auto-generated .app.bluehost.ai address that Bluehost's docs say is not indexed — a public business site needs a paid plan and its own domain",
+          "Free sites live on an auto-generated .app.bluehost.ai address that Bluehost's docs say is not indexed, a public business site needs a paid plan and its own domain",
           "Running out of credits pauses new edits but never takes your site offline; credits expire after 30 days and do not roll over",
-          "It is browser-based only with no native app, and it is not a full ecommerce platform — selling products is Bluehost's separate AI Store",
+          "It is browser-based only with no native app, and it is not a full ecommerce platform: selling products is Bluehost's separate AI Store",
         ]}
       />
 
@@ -199,18 +199,18 @@ const BluehostAiBuilderReviewContent = () => (
         want, answer a few clarifying questions, and it generates the pages,
         the copy, the images and a dashboard for handling enquiries. Hosting is
         included on every plan and never consumes credits, and there are{" "}
-        <strong>no native apps</strong> &mdash; no iOS, Android, macOS or
+        <strong>no native apps</strong>: no iOS, Android, macOS or
         Windows client, just the web interface.
       </p>
 
       <p>
         It helps to place it against the rest of Bluehost’s lineup. Bluehost
-        is best known as a WordPress host &mdash; we cover its shared and
+        is best known as a WordPress host. We cover its shared and
         managed plans in depth in{" "}
         <Link href="/blogs/bluehost-review" className="text-indigo-700 underline decoration-indigo-300 underline-offset-4">
           our full Bluehost review
-        </Link>{" "}
-        &mdash; but the AI Builder is a separate, newer product aimed at people
+        </Link>,
+        but the AI Builder is a separate, newer product aimed at people
         who do not want to assemble a site from parts. It is also{" "}
         <strong>not an ecommerce platform</strong>: selling products online is
         the job of Bluehost’s separate AI Store, which is a different tool
@@ -250,8 +250,8 @@ const BluehostAiBuilderReviewContent = () => (
       </figure>
 
       <p>
-        The prompt screen asked one question &mdash; “What do you want to
-        build?” &mdash; with a free-text box, a live credit counter showing{" "}
+        The prompt screen asked one question: “What do you want to
+        build?” with a free-text box, a live credit counter showing{" "}
         <strong>5 credits left</strong>, and example prompts below it. Here is
         the brief I typed for BrightPath Digital:
       </p>
@@ -290,9 +290,9 @@ const BluehostAiBuilderReviewContent = () => (
 
       <p>
         Generation was not a silent spinner. The left panel ticked through a
-        checklist in plain English &mdash; set up your site’s look, adding
+        checklist in plain English: set up your site’s look, adding
         your enquiries and content, building your dashboard, building your
-        pages &mdash; with a progress bar at the top and a note that it{" "}
+        pages with a progress bar at the top and a note that it{" "}
         <em>keeps going if you leave</em>. While it worked, it asked one free
         clarifying question (“Which best describes you?” with
         business owner, freelancer or agency, developer and hobbyist options)
@@ -327,13 +327,13 @@ const BluehostAiBuilderReviewContent = () => (
       <p>
         My prompt had listed Home, About, Services, Pricing and Contact, plus a
         Projects section. The text arrived cut off after{" "}
-        <strong>Pricing</strong> &mdash; and rather than building a
+        <strong>Pricing</strong>, and rather than building a
         five-page stub, the AI filled the gap itself, adding Projects and
         Contact pages. In the finished navigation the Projects page appears as{" "}
         <strong>Work</strong>. Treat this as <strong>one example from one
         test</strong>, not a rule: it shows what happened to my prompt, not what
         will always happen to yours. It is also a fair illustration of the trade
-        you make with any AI builder &mdash; speed in exchange for letting the
+        you make with any AI builder: speed in exchange for letting the
         model make some decisions for you.
       </p>
 
@@ -382,9 +382,9 @@ const BluehostAiBuilderReviewContent = () => (
 
       <p>
         The Services page laid out five service cards under the heading
-        “Everything you need to grow online, in one place” &mdash;
+        “Everything you need to grow online, in one place”:
         Search Engine Optimisation, Website Development, Google Ads Management,
-        Social Media Marketing and Digital Strategy &mdash; each with a short
+        Social Media Marketing and Digital Strategy, each with a short
         description and a Learn more link, headed by a “5 services, one
         team” count. That is a coherent structure for the fictional
         agency, not a generic placeholder grid.
@@ -422,7 +422,7 @@ const BluehostAiBuilderReviewContent = () => (
           decoding="async"
         />
         <figcaption>
-          The generated FAQ, the closing call-to-action and the footer &mdash;
+          The generated FAQ, the closing call-to-action and the footer:
           the last pieces a small-business site usually has to build by hand.
         </figcaption>
       </figure>
@@ -446,8 +446,8 @@ const BluehostAiBuilderReviewContent = () => (
       </ol>
 
       <p>
-        Eleven of the twelve checks went the way I wanted; the twelfth &mdash;
-        the cut-off prompt &mdash; is the one worth thinking about before you
+        Eleven of the twelve checks went the way I wanted; the twelfth (
+        the cut-off prompt) is the one worth thinking about before you
         rely on the tool for a client deliverable.
       </p>
 
@@ -506,7 +506,7 @@ const BluehostAiBuilderReviewContent = () => (
         plan lets you connect a domain you own; and one credit buys one
         site-changing AI message, however much you pack into it. Clarifying
         questions, previews, publishing and hosting are free. When credits run
-        out, new changes pause &mdash; your site stays online. Credits do not
+        out, new changes pause, but your site stays online. Credits do not
         roll over and expire 30 days after they are added, and annual plans get
         the same monthly allowance rather than a year of credits at once.
       </p>
@@ -543,7 +543,7 @@ const BluehostAiBuilderReviewContent = () => (
           </Link>
         </div>
         <p className="mt-4 text-xs text-slate-500">
-          Affiliate link &mdash; we may earn a commission at no extra cost to
+          Affiliate link: we may earn a commission at no extra cost to
           you.
         </p>
       </div>
@@ -560,7 +560,7 @@ const BluehostAiBuilderReviewContent = () => (
         no matter how many edits you request inside it. Ask for a new page, a
         rewritten headline and a colour change in one message and you have spent
         one credit; send them as three messages and you have spent three. The
-        practical skill the builder teaches you is batching &mdash; collect
+        practical skill the builder teaches you is batching: collect
         everything you want changed, then send it as a single request.
       </p>
 
@@ -568,7 +568,7 @@ const BluehostAiBuilderReviewContent = () => (
         What does <em>not</em> cost a credit matters just as much: clarifying
         questions, previews, publishing, and hosting itself are all free. My
         test used the onboarding question, several previews and the publish flow
-        without touching the balance. And the failure mode is gentle &mdash;
+        without touching the balance. And the failure mode is gentle 
         when credits are exhausted, new AI changes pause while your published
         site stays online. Nobody’s website disappears because they ran out
         of edits.
@@ -584,8 +584,8 @@ const BluehostAiBuilderReviewContent = () => (
         ending in <strong>.app.bluehost.ai</strong>, and Bluehost’s own
         documentation states that these free addresses are{" "}
         <strong>not indexed by search engines</strong>. For a personal
-        experiment that is irrelevant. For BrightPath Digital &mdash; or any
-        real business that needs to be found &mdash; it means the free plan is a
+        experiment that is irrelevant. For BrightPath Digital, or any
+        real business that needs to be found, it means the free plan is a
         drafting table, not a launch. A public business site needs a paid plan
         and a domain of its own.
       </p>
@@ -595,7 +595,7 @@ const BluehostAiBuilderReviewContent = () => (
         <strong>browser-only</strong> (no native app, nothing to install), and
         it is <strong>not a full ecommerce platform</strong> (product selling
         lives in Bluehost’s separate AI Store). Neither is a flaw if you
-        know about them going in &mdash; both are reasons to be clear about
+        know about them going in: both are reasons to be clear about
         what you are buying before you commit.
       </p>
 
@@ -609,29 +609,29 @@ const BluehostAiBuilderReviewContent = () => (
           "One prompt produced six coherent pages with the palette, navigation, enquiry form and dashboard I asked for",
           "A genuinely free plan: $0, no credit card, hosting included, and clarifying questions, previews and publishing never spend credits",
           "The build narrates itself with a visible checklist and keeps going if you leave the tab",
-          "Clear credit economics — one credit per site-changing message, whatever its size — which rewards batching edits",
+          "Clear credit economics: one credit per site-changing message, whatever its size, which rewards batching edits",
           "Running out of credits only pauses new edits; the published site stays online",
         ]}
         cons={[
           "Free sites live on an auto .app.bluehost.ai address that Bluehost says is not indexed, so organic visibility needs a paid plan",
-          "My prompt was cut off after Pricing and the AI chose the remaining pages for me — speed in exchange for some control",
+          "My prompt was cut off after Pricing and the AI chose the remaining pages for me: speed in exchange for some control",
           "No native apps at all: everything happens in a browser tab",
-          "Not an ecommerce platform — real stores are pushed to Bluehost’s separate AI Store",
+          "Not an ecommerce platform: real stores are pushed to Bluehost’s separate AI Store",
           "Credits expire after 30 days and never roll over, so heavy editing months push you toward top-ups",
         ]}
       />
 
       <h2 id="who-its-for" className="text-2xl font-bold">
-        Who it is for — and the verdict
+        Who it is for and the verdict
       </h2>
 
       <p>
-        The Bluehost AI Builder earns its place for a specific reader: someone
+        The Bluehost AI Builder earns its place for a specific reader, someone
         who needs a credible small-business site this week, has no design
         budget, and accepts that an AI will make some choices on their behalf.
-        My test site was not something I would hand to a client without edits
-        &mdash; the sample packages, team and contact details all need
-        replacing &mdash; but it was a complete, navigable, on-brand site after
+        My test site was not something I would hand to a client without edits (
+         the sample packages, team and contact details all need
+        replacing) but it was a complete, navigable, on-brand site after
         a single prompt, and that is the honest trade.
       </p>
 
@@ -652,7 +652,7 @@ const BluehostAiBuilderReviewContent = () => (
 
       <HostInfoBox
         bestFor="First-time site owners who want a complete small-business site live quickly and will upgrade to a paid plan for their own domain"
-        rating={`⭐ 4.1 / 5 (editorial — twelve-point test, ${TESTED})`}
+        rating={`⭐ 4.1 / 5 (editorial: twelve-point test, ${TESTED})`}
         brand="bluehost"
         variant="ai-website-builder-affiliate"
       />
@@ -759,7 +759,7 @@ const BluehostAiBuilderReviewContent = () => (
           Build your own first draft with Bluehost AI Builder
         </h3>
         <p className="mx-auto mt-2 max-w-xl text-base text-slate-600">
-          Five credits a day on the free plan &mdash; enough to find out
+          Five credits a day on the free plan, enough to find out
           whether one prompt can produce your site.
         </p>
         <div className="mt-5 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
@@ -780,7 +780,7 @@ const BluehostAiBuilderReviewContent = () => (
           </Link>
         </div>
         <p className="mt-4 text-xs text-slate-500">
-          Affiliate link &mdash; we may earn a commission at no extra cost to
+          Affiliate link: we may earn a commission at no extra cost to
           you.
         </p>
       </div>
@@ -792,7 +792,7 @@ const BluehostAiBuilderReviewContent = () => (
 
 const bluehostAiBuilderReview = {
   slug: "bluehost-ai-builder-review",
-  title: "Bluehost AI Builder Review (2026): I Built a Website Using AI – Here’s What Happened",
+  title: "Bluehost AI Builder Review: I Built a Website Using AI – Here’s What Happened",
   author: "RankStack",
   date: "2026-11-28",
   updatedDate: "2026-11-28",
@@ -800,7 +800,7 @@ const bluehostAiBuilderReview = {
   categories: ["Web Hosting", "AI Tools"],
   readingTime: "14 min read",
   description:
-    "I tested Bluehost AI Builder by building a six-page business website from one prompt: what worked, what got cut off, and the real credit costs (prices checked 28 Nov 2026).",
+    "I tested Bluehost AI Builder by building a six-page business website from one prompt. What worked, what got cut off, and the real credit costs (prices checked 28 Nov 2026).",
   imageUrl: "/bluehost-ai-website-builder-blog-feature-banner.webp",
   keywords: [
     "Bluehost AI website builder",

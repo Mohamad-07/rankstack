@@ -118,7 +118,7 @@ const BestWordPressHostingAustraliaContent = () => {
             decoding="async"
           />
           <figcaption>
-            Seven WordPress hosts serving Australian websites &mdash; compared
+            Seven WordPress hosts serving Australian websites  compared
             on price, server location and renewal costs, with every figure
             checked against the provider&rsquo;s own page on {VERIFIED}.
           </figcaption>
@@ -342,7 +342,7 @@ const BestWordPressHostingAustraliaContent = () => {
           />
           <figcaption>
             VentraIP leads with local support and .AU domains from $2.00 for
-            the first year &mdash; the same Australian team backs its single
+            the first year; the same Australian team backs its single
             WordPress plan, listed at $18.50/mo before the promotional rate.
           </figcaption>
         </figure>
@@ -394,7 +394,7 @@ const BestWordPressHostingAustraliaContent = () => {
           />
           <figcaption>
             Hostinger bundles a free domain with its plans across its global
-            promotions &mdash; on the Australian WordPress page, Premium was
+            promotions. On the Australian WordPress page, Premium was
             listed at A$2.99/mo for 48 months when we checked on {VERIFIED}.
           </figcaption>
         </figure>
@@ -447,7 +447,7 @@ const BestWordPressHostingAustraliaContent = () => {
           />
           <figcaption>
             SiteGround leads with round-the-clock human support and a 4.9-star
-            industry rating &mdash; StartUp was $5.99/mo for the first 12
+            industry rating; StartUp was $5.99/mo for the first 12
             months when we checked on {VERIFIED}.
           </figcaption>
         </figure>
@@ -499,7 +499,7 @@ const BestWordPressHostingAustraliaContent = () => {
           />
           <figcaption>
             Digital Pacific&rsquo;s Black Friday offer of up to 50% off sits on
-            its Australian hosting range &mdash; WordPress Basic was $16.91/mo
+            its Australian hosting range: WordPress Basic was $16.91/mo
             on the two-year term, with every cycle published on the pricing
             page.
           </figcaption>
@@ -588,7 +588,7 @@ const BestWordPressHostingAustraliaContent = () => {
           Kinsta runs WordPress only, on Google Cloud, with 30 data centre
           locations including <strong>Sydney and Melbourne</strong>. Its entry
           plans, Single 20GB and Launch, are listed at{" "}
-          <strong>A$52.82/mo excluding tax</strong> &mdash; converted from
+          <strong>A$52.82/mo excluding tax</strong>  converted from
           US$35/mo, the currency Kinsta actually bills in, at the Reserve Bank
           rate of 1 USD = A$1.5090 on {VERIFIED}. Single 20GB covers one site
           with 10 GB storage and 20 GB monthly bandwidth, while Launch adds 15
@@ -606,8 +606,8 @@ const BestWordPressHostingAustraliaContent = () => {
             decoding="async"
           />
           <figcaption>
-            Kinsta&rsquo;s homepage during its Black Friday promotion &mdash;
-            the first month is free on new plans, then 50% off for three
+            Kinsta&rsquo;s homepage during its Black Friday promotion.
+            The first month is free on new plans, then 50% off for three
             months, before standard pricing of A$52.82/mo excluding tax takes
             over.
           </figcaption>
@@ -683,7 +683,7 @@ const BestWordPressHostingAustraliaContent = () => {
           <li>
             <strong>Star ratings are our editorial assessment.</strong> The
             scores in each provider card reflect published plan limits, support
-            channels, uptime guarantees and price transparency &mdash; they are
+            channels, uptime guarantees and price transparency; they are
             not results from laboratory benchmark tests.
           </li>
         </ul>
@@ -796,7 +796,7 @@ const BestWordPressHostingAustraliaContent = () => {
             email hosting comparison
           </Link>
           ). Confirm GST treatment at checkout, and remember Kinsta bills in US
-          dollars &mdash; its AUD prices here use the Reserve Bank rate of
+          dollars; its AUD prices here use the Reserve Bank rate of
           1 USD = A$1.5090 on {VERIFIED}.
         </p>
 
@@ -1032,7 +1032,7 @@ const BestWordPressHostingAustraliaContent = () => {
 
         <ul>
           <li>
-            Crazy Domains WordPress Hosting &mdash;{" "}
+            Crazy Domains WordPress Hosting {" "}
             <a
               href="https://www.crazydomains.com.au/wordpress-hosting/"
               target="_blank"
@@ -1044,7 +1044,7 @@ const BestWordPressHostingAustraliaContent = () => {
             &middot; verified {VERIFIED}
           </li>
           <li>
-            VentraIP WordPress Hosting &mdash;{" "}
+            VentraIP WordPress Hosting {" "}
             <a
               href="https://ventraip.com.au/web-hosting/wordpress-hosting/"
               target="_blank"
@@ -1056,7 +1056,7 @@ const BestWordPressHostingAustraliaContent = () => {
             &middot; verified {VERIFIED}
           </li>
           <li>
-            Hostinger WordPress Hosting (AU) &mdash;{" "}
+            Hostinger WordPress Hosting (AU) {" "}
             <a
               href="https://www.hostinger.com/au/wordpress-hosting"
               target="_blank"
@@ -1068,7 +1068,7 @@ const BestWordPressHostingAustraliaContent = () => {
             &middot; verified {VERIFIED}
           </li>
           <li>
-            SiteGround WordPress Hosting (AU) &mdash;{" "}
+            SiteGround WordPress Hosting (AU) {" "}
             <a
               href="https://au.siteground.com/wordpress-hosting.htm"
               target="_blank"
@@ -1080,7 +1080,7 @@ const BestWordPressHostingAustraliaContent = () => {
             &middot; verified {VERIFIED}
           </li>
           <li>
-            Digital Pacific WordPress Hosting &mdash;{" "}
+            Digital Pacific WordPress Hosting {" "}
             <a
               href="https://www.digitalpacific.com.au/wordpress/wordpress-hosting/"
               target="_blank"
@@ -1092,7 +1092,7 @@ const BestWordPressHostingAustraliaContent = () => {
             &middot; verified {VERIFIED}
           </li>
           <li>
-            WP Engine Plans &mdash;{" "}
+            WP Engine Plans {" "}
             <a
               href="https://wpengine.com/plans/"
               target="_blank"
@@ -1104,7 +1104,7 @@ const BestWordPressHostingAustraliaContent = () => {
             &middot; verified {VERIFIED}
           </li>
           <li>
-            Kinsta WordPress Hosting &mdash;{" "}
+            Kinsta WordPress Hosting {" "}
             <a
               href="https://kinsta.com/wordpress-hosting/"
               target="_blank"
@@ -1116,7 +1116,7 @@ const BestWordPressHostingAustraliaContent = () => {
             &middot; verified {VERIFIED}
           </li>
           <li>
-            Exchange rate for Kinsta&rsquo;s USD pricing &mdash;{" "}
+            Exchange rate for Kinsta&rsquo;s USD pricing {" "}
             <a
               href="https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
               target="_blank"
