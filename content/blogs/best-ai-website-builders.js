@@ -446,8 +446,9 @@ const AiWebsiteBuildersContent = () => {
           className="w-full"
         />
         <figcaption>
-          Bluehost&apos;s AI builder promises an SEO-ready first version in
-          minutes describe the business, add a logo, publish.
+          The separate Bluehost AI Builder product, not WonderSuite: describe
+          the business, add a logo, publish. WonderSuite works inside
+          WordPress instead.
         </figcaption>
       </figure>
 
@@ -460,6 +461,25 @@ const AiWebsiteBuildersContent = () => {
         Squarespace but nothing here boxes you in later. We covered the
         hosting side in depth in our{" "}
         <Link href="/blogs/bluehost-review">Bluehost review</Link>.
+      </p>
+
+      <p>
+        It is worth keeping two Bluehost products apart, because they solve
+        different problems. WonderSuite, covered here, is an AI-guided setup
+        for WordPress: it installs WordPress, picks a theme and drafts starter
+        pages, then hands you the full WordPress editor to work in from then
+        on. Bluehost AI Builder is a separate, newer product that never
+        touches WordPress at all. You describe the site you want in a chat,
+        answer a few guided questions, and it generates the pages, copy and
+        enquiry handling for you, with hosting included and a credit system
+        that meters how many AI edits you make each month. Choose WonderSuite
+        when you want WordPress flexibility with the homework removed; choose
+        AI Builder when you want the finished site without meeting WordPress
+        at all. We tested the latter end to end in our{" "}
+        <Link href="/blogs/bluehost-ai-builder-review">
+          Bluehost AI Builder review
+        </Link>
+        .
       </p>
 
       <h3>Bluehost WonderSuite pricing</h3>
